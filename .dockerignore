@@ -1,0 +1,10 @@
+.git/
+.tsupgrader/
+**/__pycache__/
+**/*.py[cod]
+**/.env
+**/.session_secret
+**/backups/
+**/node_modules/
+backend/business_erp.db
+frontend/dist/

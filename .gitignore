@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv-1/
+venv/
+.env
+**/.tsupgrader/
+backend/.session_secret
+backend/backups/
+backend/business_erp.db
+data/*.db
