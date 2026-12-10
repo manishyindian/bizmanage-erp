@@ -1,4 +1,5 @@
-﻿# BizManage Pro ERP
+**Live Demo:** [https://bizmanage-erp-demo.onrender.com](https://bizmanage-erp-demo.onrender.com)
+ # BizManage Pro ERP
 
 A full-stack Enterprise Resource Planning (ERP) web application built with **FastAPI** and a modern frontend.
 
